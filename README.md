@@ -3,26 +3,39 @@ Interactive browser-based adventure game created for WEB-115 using HTML, CSS, an
 
 # Flow Chart 
 flowchart TD
-A[Scene 1: Forest of Eldergrove]
-A --> B[Choose Class]
-B --> C(Knight)
-B --> D(Rogue)
-B --> E(Wizard)
-C --> F[Get Clues]
-D --> F
-E --> F
-F --> G[Choose Investigation]
-G --> H(Ancient Shrine)
-G --> I(Abandoned WatchTower)
-H --> J[Learn about Necromancer]
-I --> J
-J --> K[Obtain Holy Relic]
-K --> L[Enter Corrupted Forest]
-L --> M[Battle Undead Dragon]
-M --> N[Final Battle]
-N --> O[Knight Ending]
-N --> P[Rogue Ending]
-N --> Q[Wizard Ending]
-N --> R[Failure Ending]
+A[Scene 1: Curse of Sylvanreach]
+A --> B[Begin Adventure]
+A --> C[Leave Village]
+C --> Z[Failure Ending]
+B --> D[Choose Class]
+D --> E[Knight]
+D --> F[Rogue]
+D --> G[Wizard]
+E --> H[Gather Clues]
+F --> H
+G --> H 
+H --> I[Choose Investigation]
+I --> J[Ancient Shrine First]
+I --> K[Watchtower First]
+J --> L[Visit Watchtower]
+K --> M[Visit Ancient Shrine]
+L --> N[Learn About Necromancer]
+M --> N
+N --> O[Search for Relic]
+O --> P[Rush Ahead]
+O --> Q[Search Temple]
+P --> Z
+Q --> R[Puzzle: Chamber of Light]
+R --> S[Obtain Holy Relic]
+S --> T[Enter Corrupted Forest]
+T --> U[Battle Undead Dragon]
+U --> V[Use Holy Relic]
+U --> W[Fight without Relic]
+W --> Z
+V --> X[Final Battle]
+X --> Y1[Knight Ending]
+X --> Y2[Rougue Ending]
+X --> Y3[Wizard Ending]
+
    
     
