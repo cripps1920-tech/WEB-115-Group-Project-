@@ -42,7 +42,7 @@ X --> Y3[Wizard Ending]
 
 # Project Checklist 
 ## Story Development 
-- [ ] Story Theme Selected
+- [x] Story Theme Selected
 - [ ] Main Story line created
 - [ ] Character classes created
 - [ ] Multiple endings planed
