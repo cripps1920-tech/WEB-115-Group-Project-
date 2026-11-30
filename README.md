@@ -54,10 +54,10 @@ X --> Y3[Wizard Ending]
 - [ ] GitHub pages configured
 
 ## HTML
-- [ ] Create index.html
-- [ ] Add title and story paragraphs
-- [ ] Add image element
-- [ ] Add story buttons
+- [x] Create index.html
+- [x] Add title and story paragraphs
+- [x] Add image element
+- [x] Add story buttons
 
 ## CSS 
 - [ ] Create Stylesheet
