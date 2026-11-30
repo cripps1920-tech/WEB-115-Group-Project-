@@ -43,14 +43,14 @@ X --> Y3[Wizard Ending]
 # Project Checklist 
 ## Story Development 
 - [x] Story Theme Selected
-- [ ] Main Story line created
-- [ ] Character classes created
-- [ ] Multiple endings planed
-- [ ] Story Flow chart completed
+- [x] Main Story line created
+- [x] Character classes created
+- [x] Multiple endings planed
+- [x] Story Flow chart completed
 
 ## Repository Setup
-- [ ] Shared GitHub repository created
-- [ ] Team members invited
+- [x] Shared GitHub repository created
+- [x] Team members invited
 - [ ] GitHub pages configured
 
 ## HTML
