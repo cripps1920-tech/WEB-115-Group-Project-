@@ -37,7 +37,7 @@ U --> W[Fight without Relic]
 W --> Z
 V --> X[Final Battle]
 X --> Y1[Knight Ending]
-X --> Y2[Rougue Ending]
+X --> Y2[Rogue Ending]
 X --> Y3[Wizard Ending]
 
 # Project Checklist 
