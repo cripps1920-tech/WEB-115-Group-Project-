@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>The Curse of Sylvanreach</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div id="game-container">
+        
+        <!-- Story Title  -->
+
+        <h1 id="story-title">The Curse of Sylvanreach</h1>
+
+       
+       
+        <!-- Player Information -->
+
+        <div id="player-info">
+
+            <p>Character: <span id="character-display">None</span></p>
+
+            <p>Health: <span id="health-display">100</span>/100</p>
+
+        </div>
+
+
+
+        <!-- Story Image -->
+
+        <img id="story-image" src="images/forest.jpg" alt="Forest">
+        <div id="image-tooltip" hidden></div>
+
+        <!-- Story Content -->
+
+        <div id="story-content">
+
+            <p id="paragraph1"></p>
+            <p id="paragraph2"></p>
+            <p id="paragraph3"></p>
+
+        </div>
+
+        <button id="nextButton" hidden>Next</button>
+        
+        <!-- Player Choices -->
+
+        <div id="choices-container">
+
+            <button id="choice1"></button>
+            <button id="choice2"></button>
+            <button id="choice3" hidden></button>
+
+        </div>
+
+        <!-- Puzzle area (Scene 6)-->
+         <div id="puzzle-container" hidden>
+            <label for="passwordInput">Enter the password:</label>
+            <input type="text" id="passwordInput" placeholder="Enter password">
+            <button id="submitPassword">Submit</button>
+         </div>
+
+        <!-- Feedback -->
+            <p id="feedback-message"></p>
+
+        <!-- Inventory -->
+            <h2>Inventory</h2>
+            <ul id="inventory-list"></ul>
+            <button id="saveButton">Save Game</button>
+            <button id="loadButton">Load Game</button>
+
+    </div>
+
+    <script src="js/classes.js"></script>
+    <script src="js/scenes.js"></script>
+    <script src="js/game.js"></script>
+    <script src="js/interactions.js"></script>
+   
+  
+    
+
+</body>
+</html>
