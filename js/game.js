@@ -198,24 +198,6 @@ function loadScene(sceneId) {
     displayChoices();
 }
 
-updatePlayerInfo();
-
-    currentParagraphIndex = 0;
-
-    const scene = scenes[sceneId];
-
-    passwordContainer.hidden = true;
-    passwordInput.value = "";
-    feedbackMessage.textContent = "";
-
-    updateImage(scene.image);
-
-    displayParagraphs();
-
-    displayChoices();
-}
-
-
 // Update the player's inventory
 function updateInventory() {
 

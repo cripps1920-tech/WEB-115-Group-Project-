@@ -1,3 +1,4 @@
+console.log("Interactions loaded");
 // Next button event
 nextButton.addEventListener("click", nextParagraphs);
 
@@ -57,4 +58,8 @@ document.addEventListener("keydown", function(event) {
 });
 
 // Start the game
+loadScene("scene1");
+
+console.log("Starting game");
+
 loadScene("scene1");
