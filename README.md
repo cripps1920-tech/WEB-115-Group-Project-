@@ -97,5 +97,14 @@ X --> Y3[Wizard Ending]
 - [ ] Final GitHub Repository link
 - [ ] GitHub pages link
 - [ ] Final review with group 
-   
-    
+
+## Team Responsibilities 
+## Samantha Cripps
+- Developed the project story and narrative structure
+- Created the flow chart outlining all story paths and player choices
+- Created and maintained GitHub Repository
+- Coordinated team communication and project discussion
+- Organized and participated in team meetings
+- Assisted with project planning, testing and documentation
+
+
