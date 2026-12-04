@@ -18,7 +18,7 @@
 
         <!-- Story Image -->
 
-        <img id="story-image" src="images/forest.jpg" alt="Forest">
+        <img id="story-image" src="images/forest.jpg" alt="Story Image">
 
         <!-- Story Content -->
 
@@ -30,15 +30,43 @@
 
         </div>
         
+        <!--Feedback Area-->
+        <div id="feedback-message"></div>
+
+        <!--Player Information-->
+        <div id="player-info">
+            <p>
+                Health:
+                <span id="health-display">100</span>
+            </p>
+            <p>
+                Class:
+                <span id="character-display">None</span>
+            </p>
+
+        </div>
+
+        <!--Inventory-->
+        <div id="inventory">
+
+            <h2>Inventory</h2>
+
+            <ul id="inventory-list"></ul>
+
+        </div>
+
         <!-- Player Choices -->
 
-        <div id="button-container">
+        <div id="choices-container">
 
             <button id="choice1"></button>
             <button id="choice2"></button>
             <button id="choice3" hidden></button>
 
         </div>
+
+        <!--Next Button-->
+        <button id="nextButton" hidden> Next </button>
 
         <!-- Puzzle area (Scene 6)-->
          <div id="puzzle-container" hidden>
@@ -47,13 +75,19 @@
             <button id="submitPassword">Submit</button>
          </div>
 
+         <!--Save/Load-->
+         <div id="save-load-container">
+            <button id="saveButton">Save Game</button>
+            <button id="loadButton">Load Game</button>
+         </div>
+
     </div>
 
     
-    <script src="js/interactions.js"></script>
-    <script src="js/game.js"></script>
-    <script src="js/scenes.js"></script>
     <script src="js/classes.js"></script>
+    <script src="js/scenes.js"></script>
+    <script src="js/game.js"></script>
+    <script src="js/interactions.js"></script>
 
 </body>
 </html>
