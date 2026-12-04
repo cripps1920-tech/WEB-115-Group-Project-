@@ -5,40 +5,8 @@ Interactive browser-based adventure game created for WEB-115 using HTML, CSS, an
 The Curse of Sylvanreach is an interactive fantasy adventure where the player investigates a spreading corruption within the ancient forest of Sylvanreach. Players choose between the classes Knight, Rogue, or Wizard and gather clues from multiple locations to uncover the truth behind a powerful necromancer controlling an undead dragon and army. Player Choices determine how the story unfolds and which ending is achieved. 
 
 # Flow Chart 
-flowchart TD
-A[Scene 1: Curse of Sylvanreach]
-A --> B[Begin Adventure]
-A --> C[Leave Village]
-C --> Z[Failure Ending]
-B --> D[Choose Class]
-D --> E[Knight]
-D --> F[Rogue]
-D --> G[Wizard]
-E --> H[Gather Clues]
-F --> H
-G --> H 
-H --> I[Choose Investigation]
-I --> J[Ancient Shrine First]
-I --> K[Watchtower First]
-J --> L[Visit Watchtower]
-K --> M[Visit Ancient Shrine]
-L --> N[Learn About Necromancer]
-M --> N
-N --> O[Search for Relic]
-O --> P[Rush Ahead]
-O --> Q[Search Temple]
-P --> Z
-Q --> R[Puzzle: Chamber of Light]
-R --> S[Obtain Holy Relic]
-S --> T[Enter Corrupted Forest]
-T --> U[Battle Undead Dragon]
-U --> V[Use Holy Relic]
-U --> W[Fight without Relic]
-W --> Z
-V --> X[Final Battle]
-X --> Y1[Knight Ending]
-X --> Y2[Rogue Ending]
-X --> Y3[Wizard Ending]
+
+![Sylvanreach Holy Relic Adventure Flow](Sylvanreach%20Holy%20Relic%20Adventure%20Flow-2026-12-02-204401.png)
 
 # Project Checklist 
 ## Story Development 
