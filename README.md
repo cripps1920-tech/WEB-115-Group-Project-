@@ -74,5 +74,10 @@ The Curse of Sylvanreach is an interactive fantasy adventure where the player in
 - Coordinated team communication and project discussion
 - Organized and participated in team meetings
 - Assisted with project planning, testing and documentation
+- Created and updated HTML stucture 
 
+## Adriana De La Caridad Carballeda Garcia
+- Created JavaScript Structure
 
+## Ayden Loren Marks
+- Created CSS structure
