@@ -60,10 +60,10 @@ X --> Y3[Wizard Ending]
 - [x] Add story buttons
 
 ## CSS 
-- [ ] Create Stylesheet
-- [ ] Style Buttons
-- [ ] Style story container
-- [ ] Style Image display
+- [x] Create Stylesheet
+- [x] Style Buttons
+- [x] Style story container
+- [x] Style Image display
 
 ## JavaScript 
 - [ ] Scene navigation
