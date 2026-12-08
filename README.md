@@ -25,7 +25,7 @@ The Curse of Sylvanreach is an interactive fantasy adventure where the player in
 
 # Flow Chart 
 
-<<<<<<< HEAD
+
 ## Story Flowchart
 
 ```mermaid
@@ -101,9 +101,8 @@ flowchart TD
     class AK,AL,AM victory
 ```
 
-=======
+
 ![Sylvanreach Holy Relic Adventure Flow](Sylvanreach%20Holy%20Relic%20Adventure%20Flow-2026-12-02-204401.png)
->>>>>>> origin/main
 
 # Project Checklist 
 ## Story Development 
