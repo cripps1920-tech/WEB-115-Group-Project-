@@ -1,57 +1,118 @@
+# Team Members and Roles
+
+-**[Samantha Cripps]:** Responsible for the webpage structure, story content layout, buttons, and interactive elements. HTML. 
+-**Adriana Carballeda:**Responsible for game logic, scene navigation, branching paths, inventory management, and user interactions. JavaScript
+-**[Ayden Marks]:** Responsible for visual design, styling, layout, and the overall appearance of the game.CSS
+
 # WEB-115-Group-Project-
 Interactive browser-based adventure game created for WEB-115 using HTML, CSS, and JavaScript. Features branching story paths, multiple endings, dynamic images, user choices, and collaborative development through GitHub branches.
 
 # Application Overview 
 The Curse of Sylvanreach is an interactive fantasy adventure where the player investigates a spreading corruption within the ancient forest of Sylvanreach. Players choose between the classes Knight, Rogue, or Wizard and gather clues from multiple locations to uncover the truth behind a powerful necromancer controlling an undead dragon and army. Player Choices determine how the story unfolds and which ending is achieved. 
 
+## How to Play
+
+- Click Next to continue reading the story.
+- Select a character and make decisions to progress.
+- Collect items and review your inventory.
+- Roll the D20 when prompted.
+- Solve the password puzzle to obtain the Holy Relic.
+- Monitor your character's health.
+- Press the right arrow key to advance the story.
+- Hover over the image to display a hint.
+- Use Save Game and Load Game to manage your progress.
+- Click Restart Game to start a new adventure.
+
 # Flow Chart 
+
+## Story Flowchart
+
+```mermaid
 flowchart TD
-A[Scene 1: Curse of Sylvanreach]
-A --> B[Begin Adventure]
-A --> C[Leave Village]
-C --> Z[Failure Ending]
-B --> D[Choose Class]
-D --> E[Knight]
-D --> F[Rogue]
-D --> G[Wizard]
-E --> H[Gather Clues]
-F --> H
-G --> H 
-H --> I[Choose Investigation]
-I --> J[Ancient Shrine First]
-I --> K[Watchtower First]
-J --> L[Visit Watchtower]
-K --> M[Visit Ancient Shrine]
-L --> N[Learn About Necromancer]
-M --> N
-N --> O[Search for Relic]
-O --> P[Rush Ahead]
-O --> Q[Search Temple]
-P --> Z
-Q --> R[Puzzle: Chamber of Light]
-R --> S[Obtain Holy Relic]
-S --> T[Enter Corrupted Forest]
-T --> U[Battle Undead Dragon]
-U --> V[Use Holy Relic]
-U --> W[Fight without Relic]
-W --> Z
-V --> X[Final Battle]
-X --> Y1[Knight Ending]
-X --> Y2[Rougue Ending]
-X --> Y3[Wizard Ending]
+    A[Scene 1: The Curse of Sylvanreach] --> B{Accept Destiny?}
+    B -->|No| C[Sloth Ending]
+    B -->|Yes| D[Choose Character]
+
+    D -->|Knight| E[Gather Clues]
+    D -->|Rogue| E
+    D -->|Wizard| E
+    D -->|Dark Elf| F[Greed Ending]
+
+    E --> G[Ancient Shrine]
+    E --> H[Abandoned Watchtower]
+
+    G --> I{Roll D20}
+    I -->|11-20| J[Decode Success]
+    I -->|1-10| K[Decode Failure]
+
+    J --> L[Collect Temple Key]
+    K --> L
+
+    L --> M[Inner Chamber]
+    M --> N[Collect Decoder]
+    N --> O[Collect Holy Symbol]
+
+    H --> P[Collect Dragon Notes]
+
+    O --> Q{All Evidence Collected?}
+    P --> Q
+
+    Q -->|Missing Holy Symbol| G
+    Q -->|Missing Dragon Notes| H
+    Q -->|Yes| R[Learn About Necromancer]
+
+    R -->|Rush Ahead| S[Unprepared Ending]
+    R -->|Search for Relic| T[Chamber of Light]
+
+    T --> U{Password Validation}
+    U -->|Invalid Format| T
+    U -->|Incorrect| V{Three Failed Attempts?}
+    V -->|No| T
+    V -->|Yes| W[Puzzle Failure Ending]
+
+    U -->|Correct| X[Collect Holy Relic]
+    X --> Y[Corrupted Forest]
+
+    Y --> Z[Main Entrance]
+    Y --> AA[Hidden Passage]
+
+    Z --> AB[Lose 30 Health Points]
+    AB --> AC[Battle Undead Dragon]
+    AA --> AC
+
+    AC -->|Attack Without Relic| AD[Dragon Failure Ending]
+    AC -->|Use Holy Relic| AJ{Has Holy Relic?}
+    AJ -->|No| AD
+    AJ -->|Yes| AE[Final Battle]
+
+    AE --> AF{Roll D20}
+    AF -->|1-10| AG[Final Battle Failure Ending]
+    AF -->|11-20| AH{Character Class}
+
+    AH -->|Knight| AK[Knight Ending]
+    AH -->|Rogue| AL[Rogue Ending]
+    AH -->|Wizard| AM[Wizard Ending]
+
+    classDef failure fill:#792e2e,color:#fff,stroke:#a54c4c
+    classDef victory fill:#235d40,color:#fff,stroke:#39845A
+
+    class C,F,S,W,AD,AG failure
+    class AK,AL,AM victory
+```
+
 
 # Project Checklist 
 ## Story Development 
 - [x] Story Theme Selected
-- [x] Main Story line created
+- [x] Main Storyline created
 - [x] Character classes created
-- [x] Multiple endings planed
+- [x] Multiple endings planned
 - [x] Story Flow chart completed
 
 ## Repository Setup
 - [x] Shared GitHub repository created
 - [x] Team members invited
-- [ ] GitHub pages configured
+- [x] GitHub pages configured
 
 ## HTML
 - [x] Create index.html
@@ -66,36 +127,36 @@ X --> Y3[Wizard Ending]
 - [x] Style Image display
 
 ## JavaScript 
-- [ ] Scene navigation
-- [ ] Class selection system
-- [ ] Inventory/Relic tracking
-- [ ] Story Branching
-- [ ] Ending Logic
+- [x] Scene navigation
+- [x] Class selection system
+- [x] Inventory/Relic tracking
+- [x] Story Branching
+- [x] Ending Logic
 
 ## Project Requirements 
-- [ ] Event Listeners
-- [ ] Functions
-- [ ] Conditional logic
-- [ ] Loops
-- [ ] Dynamic DOM creation
-- [ ] Three JavaScript classes
-- [ ] JSON save/load system
-- [ ] Cookies
-- [ ] Error handling
-- [ ] Keyboard input
-- [ ] Image hover effect
-- [ ] Text input puzzle
-- [ ] Regex validation
+- [x] Event Listeners
+- [x] Functions
+- [x] Conditional logic
+- [x] Loops
+- [x] Dynamic DOM creation
+- [x] Three JavaScript classes
+- [x] JSON save/load system
+- [x] Cookies
+- [x] Error handling
+- [x] Keyboard input
+- [x] Image hover effect
+- [x] Text input puzzle
+- [x] Regex validation
 
 ## Testing
-- [ ] Test all story paths
-- [ ] Test puzzle functionality
-- [ ] Test Endings
-- [ ] Fix bugs
+- [x] Test all story paths
+- [x] Test puzzle functionality
+- [x] Test Endings
+- [x] Fix bugs
 
 ## Submission
-- [ ] Final GitHub Repository link
-- [ ] GitHub pages link
-- [ ] Final review with group 
+- [x] Final GitHub Repository link
+- [x] GitHub pages link
+- [x] Final review with group 
    
     
