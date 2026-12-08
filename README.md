@@ -178,10 +178,9 @@ flowchart TD
 
 ## Adriana De La Caridad Carballeda Garcia
 - Created JavaScript Structure
-- Coordinated team communication and project discussion
-- Organized and participated in team meetings
+- Participated in team communication and project discussion
+- Participated in team meetings
 - Assisted with project planning, testing and documentation
-- Updated JavaScript, CSS and HTML
 
 ## Ayden Loren Marks
 - Created CSS structure
