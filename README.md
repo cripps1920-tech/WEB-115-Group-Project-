@@ -1,7 +1,7 @@
 # Team Members and Roles
 
--**[Samantha Cripps]:** Responsible for the webpage structure, story content layout, buttons, and interactive elements. HTML. 
--**Adriana Carballeda:**Responsible for game logic, scene navigation, branching paths, inventory management, and user interactions. JavaScript
+-**[Samantha Cripps]:** Responsible for the webpage structure, story content layout, buttons, and interactive elements. HTML. Storyline and structure. Created flowchart   
+-**Adriana Carballeda:**Responsible for game logic, scene navigation, branching paths, inventory management, and user interactions. JavaScript Updated flowchart 
 -**[Ayden Marks]:** Responsible for visual design, styling, layout, and the overall appearance of the game.CSS
 
 # WEB-115-Group-Project-
@@ -101,11 +101,6 @@ flowchart TD
     class AK,AL,AM victory
 ```
 
-
-
-![Sylvanreach Holy Relic Adventure Flow](Sylvanreach%20Holy%20Relic%20Adventure%20Flow-2026-12-02-204401.png)
-
-
 # Project Checklist 
 ## Story Development 
 - [x] Story Theme Selected
@@ -174,7 +169,9 @@ flowchart TD
 - Coordinated team communication and project discussion
 - Organized and participated in team meetings
 - Assisted with project planning, testing and documentation
-- Created and updated HTML stucture 
+- Created and updated HTML stucture
+- Assisted JavaScript and CSS in checking for errors in code
+  
 
 ## Adriana De La Caridad Carballeda Garcia
 - Created JavaScript Structure
