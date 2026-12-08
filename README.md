@@ -158,7 +158,6 @@ flowchart TD
 - [x] Fix bugs
 
 ## Submission
-<<<<<<< HEAD
 - [x] Final GitHub Repository link
 - [x] GitHub pages link
 - [x] Final review with group
