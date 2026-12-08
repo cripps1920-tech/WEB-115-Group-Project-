@@ -25,6 +25,7 @@ The Curse of Sylvanreach is an interactive fantasy adventure where the player in
 
 # Flow Chart 
 
+
 ## Story Flowchart
 
 ```mermaid
@@ -101,6 +102,8 @@ flowchart TD
 ```
 
 
+![Sylvanreach Holy Relic Adventure Flow](Sylvanreach%20Holy%20Relic%20Adventure%20Flow-2026-12-02-204401.png)
+
 # Project Checklist 
 ## Story Development 
 - [x] Story Theme Selected
@@ -157,6 +160,24 @@ flowchart TD
 ## Submission
 - [x] Final GitHub Repository link
 - [x] GitHub pages link
-- [x] Final review with group 
-   
-    
+- [x] Final review with group
+
+
+## Team Responsibilities 
+## Samantha Cripps
+- Developed the project story and narrative structure
+- Created the flow chart outlining all story paths and player choices
+- Created and maintained GitHub Repository
+- Coordinated team communication and project discussion
+- Organized and participated in team meetings
+- Assisted with project planning, testing and documentation
+- Created and updated HTML stucture 
+
+## Adriana De La Caridad Carballeda Garcia
+- Created JavaScript Structure
+- Coordinated team communication and project discussion
+- Organized and participated in team meetings
+- Assisted with project planning, testing and documentation
+- Updated JavaScript, CSS and HTML
+## Ayden Loren Marks
+- Created CSS structure
