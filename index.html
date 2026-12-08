@@ -1,89 +1,74 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
+
     <title>The Curse of Sylvanreach</title>
 
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
     <div id="game-container">
-        
-        <!-- Story Title  -->
 
+        <!-- Story Title -->
         <h1 id="story-title">The Curse of Sylvanreach</h1>
 
-        <!-- Story Image -->
+        <!-- Player Information -->
+        <div id="player-info">
+            <p>Character: <span id="character-display">None</span></p>
+            <p>Health: <span id="health-display">100</span>/100</p>
+        </div>
 
-        <img id="story-image" src="images/forest.jpg" alt="Story Image">
+        <!-- Story Image -->
+         <div id="image-container">
+            <img id="story-image" src="images/forest.jpg" alt="Story scene">
+
+            <div id="image-tooltip" hidden></div>
+         </div>
+        
 
         <!-- Story Content -->
-
         <div id="story-content">
-
             <p id="paragraph1"></p>
             <p id="paragraph2"></p>
             <p id="paragraph3"></p>
-
-        </div>
-        
-        <!--Feedback Area-->
-        <div id="feedback-message"></div>
-
-        <!--Player Information-->
-        <div id="player-info">
-            <p>
-                Health:
-                <span id="health-display">100</span>
-            </p>
-            <p>
-                Class:
-                <span id="character-display">None</span>
-            </p>
-
         </div>
 
-        <!--Inventory-->
-        <div id="inventory">
-
-            <h2>Inventory</h2>
-
-            <ul id="inventory-list"></ul>
-
-        </div>
+        <!-- Next Button -->
+        <button id="nextButton" hidden>Next</button>
 
         <!-- Player Choices -->
-
         <div id="choices-container">
-
-            <button id="choice1"></button>
-            <button id="choice2"></button>
+            <button id="choice1" hidden></button>
+            <button id="choice2" hidden></button>
             <button id="choice3" hidden></button>
-
         </div>
 
-        <!--Next Button-->
-        <button id="nextButton" hidden> Next </button>
-
-        <!-- Puzzle area (Scene 6)-->
-         <div id="puzzle-container" hidden>
+        <!-- Puzzle Area -->
+        <div id="puzzle-container" hidden>
             <label for="passwordInput">Enter the password:</label>
             <input type="text" id="passwordInput" placeholder="Enter password">
             <button id="submitPassword">Submit</button>
-         </div>
+        </div>
 
-         <!--Save/Load-->
-         <div id="save-load-container">
-            <button id="saveButton">Save Game</button>
-            <button id="loadButton">Load Game</button>
-         </div>
+        <!-- Feedback -->
+        <p id="feedback-message"></p>
+
+        <!-- Inventory -->
+        <h2>Inventory</h2>
+        <ul id="inventory-list"></ul>
+
+        <!-- Save and Load Game -->
+        <button id="saveButton">Save Game</button>
+        <button id="loadButton">Load Game</button>
 
     </div>
 
-    
+    <!-- JavaScript Files -->
     <script src="js/classes.js"></script>
     <script src="js/scenes.js"></script>
     <script src="js/game.js"></script>

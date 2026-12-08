@@ -1,0 +1,429 @@
+/* ==========================================================
+   The Curse of Sylvanreach - styles.css
+   Theme: dark fantasy forest. Deep moss, bark, lantern gold,
+   and a blight red reserved for damage and errors.
+   Selectors match index.html. Comments marked TODO point to
+   spots that depend on another section (HTML or JavaScript).
+   ========================================================== */
+
+/* ---------- Design tokens ---------- */
+:root {
+    --bg-deep:     #101a14;  /* page background, near-black moss */
+    --bg-panel:    #1a271f;  /* panels and cards */
+    --bg-raised:   #243529;  /* inputs, hovered items */
+    --border:      #3a4f3f;  /* panel outlines */
+    --text:        #e4e8dc;  /* main text */
+    --text-muted:  #9fae9f;  /* secondary text */
+    --lantern:     #e0b25c;  /* accent: buttons, headings */
+    --lantern-dim: #b88c3a;  /* accent hover/pressed */
+    --blight:      #c4473a;  /* damage, errors */
+    --heal:        #6fb07a;  /* success */
+
+    --font-display: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+    --font-body:    Georgia, "Times New Roman", serif;
+    --radius:       6px;
+}
+
+/* ---------- Base ---------- */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* The HTML "hidden" attribute is used on choice3, nextButton and the
+   puzzle container. Without this rule, the display values set below
+   would override it and the elements would never hide. */
+[hidden] {
+    display: none !important;
+}
+
+body {
+    margin: 0;
+    padding: 1.5rem 1rem 3rem;
+    background: var(--bg-deep);
+    color: var(--text);
+    font-family: var(--font-body);
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+
+/* ---------- Main container ---------- */
+#game-container {
+    max-width: 760px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+/* ---------- Title ---------- */
+#story-title {
+    margin: 0;
+    text-align: center;
+    font-family: var(--font-display);
+    font-size: clamp(1.9rem, 5vw, 2.8rem);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: var(--lantern);
+    text-shadow: 0 2px 14px rgba(224, 178, 92, 0.25);
+}
+
+/* ---------- Story image (assignment minimum: reasonable size) ---------- */
+#story-image {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    max-height: 420px;
+    object-fit: cover;
+    border: 2px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--bg-panel);
+}
+
+/* TODO (JS section, image hover): the tooltip/hint div does not exist in
+   index.html yet. Once it is added, give it id="image-tooltip" (or update
+   this selector). It is hidden by default, as the assignment requires.
+   The JS mouseover/mouseout listeners should toggle the "visible" class.
+
+   If the tooltip sits inside a wrapper around the image, set that
+   wrapper to position: relative so the tooltip lines up with the image. */
+#image-tooltip {
+    display: none;
+    position: absolute;
+    max-width: 260px;
+    padding: 0.5rem 0.75rem;
+    background: rgba(16, 26, 20, 0.95);
+    border: 1px solid var(--lantern);
+    border-radius: var(--radius);
+    color: var(--text);
+    font-size: 0.95rem;
+    line-height: 1.4;
+    pointer-events: none;
+    z-index: 10;
+}
+
+#image-tooltip.visible {
+    display: block;
+}
+
+/* ---------- Story text ---------- */
+#story-content {
+    padding: 1.25rem 1.5rem;
+    background: var(--bg-panel);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--lantern);
+    border-radius: var(--radius);
+}
+
+#story-content p {
+    margin: 0 0 1rem;
+    max-width: 65ch;
+}
+
+#story-content p:last-child {
+    margin-bottom: 0;
+}
+
+/* Empty paragraphs (before JS fills them in) take up no space */
+#story-content p:empty {
+    display: none;
+}
+
+/* ---------- Feedback message ---------- */
+#feedback-message {
+    min-height: 1.5rem;
+    padding: 0 0.25rem;
+    font-style: italic;
+    color: var(--text-muted);
+}
+
+/* TODO (JS section): the JS should add one of these classes to
+   #feedback-message. Match the class names to whatever the JS uses. */
+#feedback-message.success {
+    color: var(--heal);
+}
+
+#feedback-message.error,
+#feedback-message.damage {
+    color: var(--blight);
+}
+
+/* ---------- Player info ---------- */
+#player-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 2rem;
+    padding: 0.75rem 1.25rem;
+    background: var(--bg-panel);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+#player-info p {
+    margin: 0;
+    color: var(--text-muted);
+}
+
+#health-display,
+#character-display {
+    font-weight: 700;
+    color: var(--lantern);
+}
+
+/* TODO (JS section): if the JS turns health low (for example by adding a
+   "low-health" class to #health-display), this makes it read as danger. */
+#health-display.low-health {
+    color: var(--blight);
+}
+
+/* TODO (HTML + JS, optional): the assignment allows a progress bar for
+   health. If the team adds one, e.g.
+   <div id="health-bar"><div id="health-bar-fill"></div></div>
+   these rules style it, and the JS sets the fill's width as a percent. */
+#health-bar {
+    width: 100%;
+    height: 10px;
+    background: var(--bg-raised);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+#health-bar-fill {
+    height: 100%;
+    width: 100%;
+    background: var(--heal);
+    transition: width 0.4s ease;
+}
+
+/* ---------- Inventory ---------- */
+#inventory {
+    padding: 1rem 1.25rem;
+    background: var(--bg-panel);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+#inventory h2 {
+    margin: 0 0 0.5rem;
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    color: var(--lantern);
+}
+
+#inventory-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+/* Items are <li> elements the JS creates with createElement/appendChild */
+#inventory-list li {
+    padding: 0.25rem 0.75rem;
+    background: var(--bg-raised);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    font-size: 0.95rem;
+}
+
+/* Empty-state message while no items have been collected */
+#inventory-list:empty::before {
+    content: "Nothing collected yet.";
+    color: var(--text-muted);
+    font-style: italic;
+}
+
+/* ---------- Buttons (shared) ---------- */
+button {
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    padding: 0.7rem 1.25rem;
+    color: var(--bg-deep);
+    background: var(--lantern);
+    border: 2px solid var(--lantern);
+    border-radius: var(--radius);
+    cursor: pointer;
+    transition: background 0.15s ease, transform 0.1s ease;
+}
+
+button:hover {
+    background: var(--lantern-dim);
+    border-color: var(--lantern-dim);
+}
+
+button:active {
+    transform: translateY(1px);
+}
+
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid var(--text);
+    outline-offset: 2px;
+}
+
+button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+/* ---------- Choices ---------- */
+#choices-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+/* Choice buttons are text-heavy, so make them wide and left-aligned */
+#choices-container button {
+    width: 100%;
+    text-align: left;
+    line-height: 1.4;
+}
+
+/* The JS fills choice text in, so empty buttons stay out of sight */
+#choices-container button:empty {
+    display: none;
+}
+
+/* ---------- Next button ---------- */
+#nextButton {
+    align-self: flex-end;
+    min-width: 8rem;
+}
+
+/* ---------- Puzzle (Scene 6) ---------- */
+#puzzle-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1.25rem;
+    background: var(--bg-panel);
+    border: 1px solid var(--lantern);
+    border-radius: var(--radius);
+}
+
+#puzzle-container label {
+    flex-basis: 100%;
+    font-family: var(--font-display);
+    color: var(--lantern);
+}
+
+#passwordInput {
+    flex: 1 1 200px;
+    padding: 0.65rem 0.85rem;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    color: var(--text);
+    background: var(--bg-raised);
+    border: 2px solid var(--border);
+    border-radius: var(--radius);
+}
+
+#passwordInput::placeholder {
+    color: var(--text-muted);
+}
+
+/* TODO (JS section, input validation): the regex validation should add
+   "invalid" or "valid" to #passwordInput. Match the names to the JS. */
+#passwordInput.invalid {
+    border-color: var(--blight);
+}
+
+#passwordInput.valid {
+    border-color: var(--heal);
+}
+
+/* ---------- Save / Load ---------- */
+#save-load-container {
+    display: flex;
+    justify-content: center;
+    gap: 0.75rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+}
+
+/* Secondary style so these don't compete with story choices */
+#save-load-container button {
+    color: var(--lantern);
+    background: transparent;
+    border: 2px solid var(--border);
+    font-size: 0.95rem;
+}
+
+#save-load-container button:hover {
+    background: var(--bg-raised);
+    border-color: var(--lantern);
+}
+
+/* TODO (HTML + JS, optional): the assignment suggests a journal/log div
+   where new <p> elements are appended, and a countdown timer display.
+   Neither is in index.html yet. If added with these IDs, the styles
+   below apply. Otherwise rename the selectors to match. */
+#journal {
+    max-height: 200px;
+    overflow-y: auto;
+    padding: 1rem 1.25rem;
+    background: var(--bg-panel);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+#journal p {
+    margin: 0 0 0.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px dashed var(--border);
+    font-size: 0.95rem;
+    color: var(--text-muted);
+}
+
+#journal p:last-child {
+    margin-bottom: 0;
+    border-bottom: none;
+}
+
+#timer-display {
+    font-family: var(--font-display);
+    font-size: 1.3rem;
+    color: var(--blight);
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 480px) {
+    body {
+        font-size: 1rem;
+        padding: 1rem 0.75rem 2rem;
+    }
+
+    #story-content {
+        padding: 1rem;
+    }
+
+    #story-image {
+        max-height: 260px;
+    }
+
+    #save-load-container {
+        flex-direction: column;
+    }
+
+    #save-load-container button {
+        width: 100%;
+    }
+
+    #nextButton {
+        align-self: stretch;
+    }
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+    }
+}
